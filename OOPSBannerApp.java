@@ -1,12 +1,17 @@
 /**
  * OOPSBannerApp
- * This class serves as the entry point for the OOPS Banner App project.
- * Use Case 1: Printing the literal text "OOPS" to the console.
+ * Use Case 2: Displaying "OOPS" in a large 7-line banner using ASCII art.
  * @author Utkarsh Yadav
- * @version 1.0
+ * @version 2.0
  */
 public class OOPSBannerApp {
     public static void main(String[] args) {
-        System.out.println("OOPS");
+        System.out.println("  *** *** **** **** ");
+        System.out.println(" * * * * * * * ");
+        System.out.println(" * * * * * * * ");
+        System.out.println(" * * * * **** **** ");
+        System.out.println(" * * * * * * ");
+        System.out.println(" * * * * * * ");
+        System.out.println("  *** *** * **** ");
     }
 }
